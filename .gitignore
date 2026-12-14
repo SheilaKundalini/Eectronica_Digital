@@ -1,0 +1,21 @@
+# Estado de la interfaz de Obsidian (cambia constantemente)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Papelera de Obsidian
+.trash/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*~
+
+# Copias de seguridad y temporales de programas de circuitos
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+fp-info-cache
+*.lck
+~$*
