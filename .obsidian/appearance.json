@@ -1,6 +1,7 @@
 {
-  "showRibbon": false,
+  "showRibbon": true,
   "accentColor": "#5cf582",
   "cssTheme": "AnuPpuccin",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "nativeMenus": true
 }
